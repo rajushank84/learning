@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fdfbf7">
+  <meta name="description" content="A friendly, reading-led English club for Tamil speakers. Start with Tamil, grow into English, one story at a time.">
+  <title>Read with Nat — Build the English you've always wanted</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Introductory video lightbox: replace the placeholder div with your video embed when ready. -->
+  <div class="intro-overlay" id="introOverlay" role="dialog" aria-modal="true" aria-labelledby="introTitle" aria-describedby="introDescription">
+    <button class="intro-close" id="introClose" type="button" aria-label="Close introduction">×</button>
+    <div class="intro-dialog">
+      <div class="intro-top">
+        <div class="eyebrow">Vanakkam!</div>
+        <h2 id="introTitle">Vaanga, serndhu padippom!</h2>
+        <p id="introDescription">A different way to learn English. A little reading goes a long way.</p>
+      </div>
+      <div class="video-placeholder" aria-label="Introductory video placeholder">
+        <div>
+          <div class="play-symbol">▶</div>
+          <strong>Nat's introduction goes here</strong>
+          <span>Replace this box with your video embed</span>
+        </div>
+      </div>
+      <div class="intro-actions">
+        <button class="btn" id="continueButton" type="button">Continue <span class="arrow">→</span></button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Read with Nat home"><span class="brand-mark">R</span><span>Read with Nat</span></a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#how">How it works</a>
+        <a href="#why">Why reading?</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#about">About Nat</a>
+      </nav>
+      <a class="btn" href="https://wa.me/91XXXXXXXXXX?text=Hi%20Nat%21%20I%20came%20across%20Read%20with%20Nat%20and%20would%20like%20to%20know%20more.">Let's read together <span class="arrow">→</span></a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">English reading club for Tamil speakers</div>
+          <h1>Build the English <span>you've always wanted.</span></h1>
+          <p class="lead">A friendly, story-led reading club for Tamil speakers. Read together, discover new words and become more comfortable expressing yourself in English.</p>
+          <p class="small" style="margin:0 0 25px">Guidance in Tamil and English · Read at your own pace</p>
+          <div class="hero-actions">
+            <a class="btn" href="https://wa.me/91XXXXXXXXXX?text=Hi%20Nat%21%20I%20came%20across%20Read%20with%20Nat%20and%20would%20like%20to%20know%20more.">Chat with Nat <span class="arrow">→</span></a>
+          </div>
+          <div class="free-note">First month <strong>FREE</strong> · No prior reading habit needed</div>
+        </div>
+        <div class="hero-art" aria-label="Illustration of an open book">
+          <div class="book-scene">
+            <span class="spark spark-one">✳</span><span class="spark spark-two">✦</span>
+            <div class="book" aria-hidden="true">
+              <div class="book-page"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="book-page"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="book-spine"></div>
+            </div>
+            <div class="float-note note-one">One story at a time.</div>
+            <div class="float-note note-two">Read. Grow. Express.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section how" id="how">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <div class="eyebrow">A simple way to begin</div>
+          <h2>Read. Understand. Express. Repeat.</h2>
+          <p class="lead">Build your English one story at a time.</p>
+        </div>
+        <div class="steps">
+          <article class="step-card reveal"><div class="step-no">01</div><h3>Find your level</h3><p>We'll have a free conversation to understand your current reading level and find a comfortable place to begin.</p></article>
+          <article class="step-card reveal"><div class="step-no">02</div><h3>Read together</h3><p>Join a small online reading group. We'll read stories together, with guidance in both Tamil and English.</p></article>
+          <article class="step-card reveal"><div class="step-no">03</div><h3>Read at home</h3><p>Get three new stories to read before the next session. Read whenever you have time, at your own pace.</p></article>
+          <article class="step-card reveal"><div class="step-no">04</div><h3>Share and grow</h3><p>Tell us what you read. Share your thoughts through voice messages, learn from others and gradually move to more challenging stories.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="why">
+      <div class="container">
+        <div class="why-grid">
+          <div class="why-intro reveal">
+            <div class="eyebrow">The power of reading</div>
+            <h2>Why learn English by reading?</h2>
+            <p class="lead">You can practise speaking every day and still struggle to find the right words.</p>
+            <p class="small">That's because speaking practice alone doesn't give you enough exposure to how English works.</p>
+            <p style="font-family:var(--serif);font-size:1.8rem;color:var(--green);margin:22px 0 0">Reading does.</p>
+          </div>
+          <div class="benefits">
+            <article class="benefit reveal"><div class="benefit-mark">✳</div><h3>Words</h3><p>Discover new words and learn how they're used in everyday situations.</p></article>
+            <article class="benefit reveal"><div class="benefit-mark">✳</div><h3>Sentences</h3><p>Get comfortable with how English sentences are formed and how ideas are expressed.</p></article>
+            <article class="benefit reveal"><div class="benefit-mark">✳</div><h3>Expression</h3><p>Learn how people describe, explain, question and communicate their thoughts.</p></article>
+            <article class="benefit reveal"><div class="benefit-mark">✳</div><h3>Understanding</h3><p>Become comfortable reading and following English without translating every sentence.</p></article>
+          </div>
+        </div>
+        <div class="bridge reveal">
+          <div class="eyebrow">Tamil and English, together</div>
+          <h3>Start with the language you know. Grow into the language you want to learn.</h3>
+          <p>At Read with Nat, we use both Tamil and English to make learning comfortable. Ask questions in Tamil. Understand the story in Tamil. Gradually find yourself reading, discussing and expressing more in English. No need to struggle in silence. No need to pretend you understand everything.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section details" id="details">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div class="eyebrow">A little more about the experience</div>
+          <h2>What happens when you join?</h2>
+          <p class="lead">A friendly group, interesting stories and steady progress at a pace that works for you.</p>
+        </div>
+        <div class="detail-list">
+          <article class="detail-card reveal"><div class="mini-label">01 · Your starting point</div><h3>Find your level</h3><p>It doesn't matter whether you can already read English books or are just beginning. We'll have a free conversation to understand where you are, what you're comfortable reading and what you'd like to achieve.</p><p>There's no entrance exam. No judgement. We'll find a suitable starting level together.</p></article>
+          <article class="detail-card reveal"><div class="mini-label">02 · Twice a week</div><h3>Guided reading sessions</h3><p>I'll introduce a new story, read aloud and guide everyone through it. We'll take turns reading, discuss what happens, explore interesting words and expressions, and clear up anything that's confusing.</p><p>Tamil explanations are welcome, especially at the beginning. As you progress, we'll gradually use more English.</p></article>
+          <article class="detail-card reveal"><div class="mini-label">03 · Between sessions</div><h3>Your reading time</h3><p>This is where most of the learning happens. After each session, you'll get three short stories to read before we meet again. Read them at your own pace. There's no need to rush.</p><p>Once you've finished a story, try recording a short voice message telling us what happened and what you thought about it. You can start in Tamil and gradually try expressing yourself in English. If you enjoy writing, try telling the story in your own words.</p></article>
+          <article class="detail-card reveal"><div class="mini-label">04 · Together</div><h3>Learn and grow</h3><p>You're not reading alone. Share your thoughts, ask questions, listen to other readers and learn from their experiences. I'll help with feedback, explanations and guidance along the way.</p><p>As you become comfortable with your current reading level, you can try the next one. You decide when you're ready.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section vision">
+      <div class="container vision-inner reveal">
+        <div class="eyebrow">Where can reading take you?</div>
+        <h2>Imagine picking up an English book and simply enjoying it.</h2>
+        <p class="lead">No stopping at every sentence. No worrying about every unfamiliar word. No constantly searching for the right expression.</p>
+        <p class="lead">Just reading, understanding and enjoying what you're reading. And gradually, finding those same words and expressions coming naturally when you speak and write.</p>
+        <div class="vision-line">One story at a time. One day at a time.</div>
+      </div>
+    </section>
+
+    <section class="content-section" id="pricing">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <div class="eyebrow">Simple and straightforward</div>
+          <h2>Start reading with us. Your first month is on us.</h2>
+        </div>
+        <div class="pricing-wrap">
+          <article class="price-card reveal">
+            <div class="eyebrow">Your first month</div>
+            <div class="price">FREE</div>
+            <p>Come along, meet the group and see if this way of learning works for you.</p>
+            <ul>
+              <li>Free initial conversation and assessment</li><li>Reading level recommendation</li><li>Access to your reading group</li><li>Two guided online sessions every week</li><li>Three new stories between sessions</li><li>Feedback and group discussions</li>
+            </ul>
+          </article>
+          <article class="price-card featured reveal">
+            <div class="eyebrow">After your first month</div>
+            <div class="price">₹1,000 <small>/ month</small></div>
+            <p>Continue reading, attending sessions and progressing with your group.</p>
+            <ul>
+              <li>Two guided online sessions every week</li><li>Three new stories between sessions</li><li>Feedback and group discussions</li><li>Guidance as you progress</li><li>No long-term commitments</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section about" id="about">
+      <div class="container about-grid">
+        <div class="portrait-placeholder reveal" aria-label="Placeholder for Nat's photograph">N</div>
+        <div class="about-copy reveal">
+          <div class="eyebrow">A little about me</div>
+          <h2>A lifelong reader. Now reading with you.</h2>
+          <p>Hi! I'm Nat.</p>
+          <p>I grew up in Chennai, in a home where books were a big part of everyday life. I started with comics and children's stories, moved on to adventure novels, and eventually found myself reading some pretty big books!</p>
+          <p>Looking back, I realize that reading played a huge part in building my English skills. Vocabulary, grammar, sentence construction and the ability to express myself all came along the way.</p>
+          <p>It helped me through a career of over 15 years in software engineering, including working in the US at companies like PayPal and LinkedIn.</p>
+          <p>Over the years, I've met many people who want to improve their English but haven't found a way that works for them. I started Read with Nat to share the joy and benefits of reading, and help more people discover what a good reading habit can do.</p>
+          <p><strong>So, let's read together!</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <div class="container">
+        <div class="eyebrow">Your next story is waiting</div>
+        <h2>You don't need perfect English to start.</h2>
+        <p>You don't even need a reading habit. You just need to be willing to read. Let's find your starting point.</p>
+        <a class="btn btn-light" href="https://wa.me/91XXXXXXXXXX?text=Hi%20Nat%21%20I%20came%20across%20Read%20with%20Nat%20and%20would%20like%20to%20know%20more.">WhatsApp Nat to get started <span class="arrow">→</span></a>
+        <p style="font-size:.85rem;margin-top:16px;margin-bottom:0">Your first conversation and first month are free.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <div><strong>Read with Nat</strong><br>Guided English Reading for Tamil Speakers.</div>
+      <div>© <span id="year"></span> Read with Nat. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const overlay = document.getElementById('introOverlay');
+      const continueButton = document.getElementById('continueButton');
+      const closeButton = document.getElementById('introClose');
+      const menuToggle = document.getElementById('menuToggle');
+      const navLinks = document.getElementById('navLinks');
+      let previousFocus = null;
+
+      function openIntro() {
+        previousFocus = document.activeElement;
+        overlay.classList.add('is-open');
+        document.body.classList.add('modal-open');
+        window.setTimeout(() => continueButton.focus(), 80);
+      }
+
+      function closeIntro() {
+        overlay.classList.remove('is-open');
+        document.body.classList.remove('modal-open');
+        if (previousFocus && typeof previousFocus.focus === 'function') previousFocus.focus();
+      }
+
+      // Show the welcome lightbox on every page load.
+      window.addEventListener('load', openIntro);
+      continueButton.addEventListener('click', closeIntro);
+      closeButton.addEventListener('click', closeIntro);
+
+      // Escape closes the lightbox; clicking the dark backdrop does too.
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && overlay.classList.contains('is-open')) closeIntro();
+      });
+      overlay.addEventListener('click', (event) => {
+        if (event.target === overlay) closeIntro();
+      });
+
+      // Mobile navigation.
+      menuToggle.addEventListener('click', () => {
+        const isOpen = navLinks.classList.toggle('open');
+        menuToggle.setAttribute('aria-expanded', String(isOpen));
+        menuToggle.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
+        menuToggle.textContent = isOpen ? '×' : '☰';
+      });
+      navLinks.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => {
+          navLinks.classList.remove('open');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.setAttribute('aria-label', 'Open navigation');
+          menuToggle.textContent = '☰';
+        });
+      });
+
+      // Gentle reveal as sections enter the viewport.
+      const revealItems = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        const observer = new IntersectionObserver((entries, obs) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        revealItems.forEach((item) => observer.observe(item));
+      } else {
+        revealItems.forEach((item) => item.classList.add('visible'));
+      }
+
+      document.getElementById('year').textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
+</html>
