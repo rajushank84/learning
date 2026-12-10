@@ -17,15 +17,18 @@
     <button class="intro-close" id="introClose" type="button" aria-label="Close introduction">×</button>
     <div class="intro-dialog">
       <div class="intro-top">
-        <div class="eyebrow">Vanakkam!</div>
-        <h2 id="introTitle">Vaanga, serndhu padippom!</h2>
-        <p id="introDescription">A different way to learn English. A little reading goes a long way.</p>
+        <!-- <div class="eyebrow">Vanakkam!</div> -->
+        <h2 id="introTitle">Your English Journey Starts Here</h2>
+        <!-- <p id="introDescription">A different way to learn English. A little reading goes a long way.</p> -->
       </div>
-      <div class="video-placeholder" aria-label="Introductory video placeholder">
+      <div class="video-container" aria-label="Introductory video placeholder">
         <div>
-          <div class="play-symbol">▶</div>
-          <strong>Nat's introduction goes here</strong>
-          <span>Replace this box with your video embed</span>
+          <div id="play" class="play-symbol" role="button">▶</div>
+          <!-- <div id="pause" class="pause-symbol hidden" role="button">||</div> -->
+          <!-- <div id="replay" class="replay-symbol hidden" role="button">⟳</div> -->
+          <video id="introVideo" src="sample-20s-360p.mp4" playsinline="true" loop="false"></video>
+          <!-- <strong>Nat's introduction goes here</strong> -->
+          <!-- <span>Replace this box with your video embed</span> -->
         </div>
       </div>
       <div class="intro-actions">
@@ -57,7 +60,7 @@
           <p class="lead">A friendly, story-led reading club for Tamil speakers. Read together, discover new words and become more comfortable expressing yourself in English.</p>
           <p class="small" style="margin:0 0 25px">Guidance in Tamil and English · Read at your own pace</p>
           <div class="hero-actions">
-            <a class="btn" href="https://wa.me/91XXXXXXXXXX?text=Hi%20Nat%21%20I%20came%20across%20Read%20with%20Nat%20and%20would%20like%20to%20know%20more.">Chat with Nat <span class="arrow">→</span></a>
+            <a class="btn" href="https://wa.me/91XXXXXXXXXX?text=Hi%20Nat%21%20I%20came%20across%20Read%20with%20Nat%20and%20would%20like%20to%20know%20more.">WhatsApp Nat to join <span class="arrow">→</span></a>
           </div>
           <div class="free-note">First month <strong>FREE</strong> · No prior reading habit needed</div>
         </div>
@@ -211,6 +214,8 @@
       const closeButton = document.getElementById('introClose');
       const menuToggle = document.getElementById('menuToggle');
       const navLinks = document.getElementById('navLinks');
+      const introVideo = document.getElementById('introVideo');
+      const play = document.getElementById('play');
       let previousFocus = null;
 
       function openIntro() {
@@ -221,10 +226,54 @@
       }
 
       function closeIntro() {
+        introVideo.pause();
         overlay.classList.remove('is-open');
         document.body.classList.remove('modal-open');
         if (previousFocus && typeof previousFocus.focus === 'function') previousFocus.focus();
+        window.scrollTo({
+          top: 0,
+          left: 0
+        });
       }
+
+      play.addEventListener('click', (event) => {
+        introVideo.play();
+        play.classList.add('hidden');
+        // pause.classList.remove('hidden');
+        // replay.classList.add('hidden');
+      });
+
+      introVideo.addEventListener('click', (event) => {
+        const isPlaying = Boolean(
+          introVideo.currentTime > 0 &&
+          !introVideo.paused &&
+          !introVideo.ended &&
+          introVideo.readyState > 2
+        );
+        if (isPlaying) {
+          introVideo.pause();
+          play.classList.remove('hidden');
+        } else {
+          introVideo.play();
+          play.classList.add('hidden');
+        }
+        // pause.classList.remove('hidden');
+        // replay.classList.add('hidden');
+      });
+
+      // pause.addEventListener('click', (event) => {
+      //   introVideo.pause();
+      //   pause.classList.add('hidden');
+      //   play.classList.remove('hidden');
+      //   replay.classList.add('hidden');
+      // });
+
+      // introVideo.addEventListener('ended', () => {
+      //   pause.classList.add('hidden');
+      //   play.classList.add('hidden');
+      //   replay.classList.remove('hidden');
+      //   introVideo.play();
+      // });
 
       // Show the welcome lightbox on every page load.
       window.addEventListener('load', openIntro);
