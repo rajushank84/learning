@@ -321,6 +321,7 @@ footer strong { color: white; }
 .story-art::before { left:8%; top:-120px; }.story-art::after { right:8%; bottom:-150px; width:300px;height:300px; }
 .story-art-word { font-family:var(--serif); color:var(--green); font-size:clamp(1.6rem,5vw,3.5rem); transform:rotate(-3deg); z-index:1; margin: 12px }
 .reading-area { padding:0 0 90px; }
+.reading-area hr { margin: 32px 0; background-color: #ddd; border: none; height: 2px; }
 .reading-layout { display:grid; grid-template-columns:minmax(0,760px) 230px; gap:54px; justify-content:center; align-items:start; }
 .story-body { background:#fffefa; border:1px solid var(--line); border-radius:22px; padding:clamp(26px,5vw,62px); box-shadow:0 12px 40px rgba(41,53,47,.045); }
 .story-body p { font-family:var(--serif); font-size:clamp(1.12rem,1.7vw,1.28rem); line-height:1.95; color:#354139; margin:0 0 1.35em; }
