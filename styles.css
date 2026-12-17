@@ -51,3 +51,45 @@
 .next-steps-close{margin:0!important;font-weight:600;color:var(--green)!important}
 @media(max-width:760px){.reading-why{grid-template-columns:1fr;gap:25px}.language-bridge{grid-template-columns:1fr;gap:18px;padding:28px}.bridge-mark{width:90px;height:90px;font-size:17px}.pricing-grid{grid-template-columns:1fr}.pricing-card>p:not(.eyebrow){min-height:0}.benefit-grid{gap:14px}.benefit-card{min-height:0}.next-steps{padding:23px 20px}}
 @media(max-width:460px){.benefit-grid{grid-template-columns:1fr}.reading-why-intro h2,.language-bridge h2,.pricing-heading h2{font-size:34px}}
+
+/* v5 additions: clear English articulation in an AI world, and a quieter pricing presentation. */
+.ai-english-section{background:#315c50;color:#fbf8f0;padding:68px 0 72px;overflow:hidden}
+.ai-english-inner{display:grid;grid-template-columns:1fr .92fr;gap:70px;align-items:center}
+.ai-english-copy .eyebrow{color:#f0cc69}
+.ai-english-copy h2{font-size:clamp(32px,4vw,45px);max-width:520px;margin-bottom:18px;color:#fbf8f0}
+.ai-english-copy>p:not(.eyebrow){color:#e1e9e1;font-size:14px;line-height:1.8;max-width:540px}
+.ai-english-copy .ai-english-footnote{font-size:11px!important;color:#c5d5ca!important;border-left:2px solid #f0cc69;padding-left:13px;margin:22px 0 0}
+.prompt-visual{position:relative;max-width:480px;width:100%;margin:0 auto;padding:10px 16px 12px 0}
+.prompt-card{position:relative;border-radius:10px 10px 10px 3px;padding:18px 20px;box-shadow:0 12px 28px #142a2340}
+.prompt-vague{background:#f2ecdf;color:#29352f;transform:rotate(-2deg);width:82%;margin-left:0}
+.prompt-clear{background:#fbf8f0;color:#29352f;transform:rotate(1.5deg);width:94%;margin-left:auto;border:2px solid #f0cc69}
+.prompt-label{display:block;font-size:9px;text-transform:uppercase;letter-spacing:.14em;font-weight:700;color:#68736b;margin-bottom:9px}
+.prompt-card p{font:20px/1.35 var(--serif);margin:0 0 12px}
+.prompt-clear p{font-size:18px}
+.prompt-response{display:inline-block;color:#315c50;font-size:10px;font-weight:700;background:#e5eee5;border-radius:20px;padding:5px 9px}
+.prompt-arrow{color:#f0cc69;font-size:27px;text-align:center;line-height:1.2;padding:2px 0;position:relative;z-index:2}
+.prompt-spark{position:absolute;right:0;top:0;color:#f0cc69;font-size:36px;transform:rotate(12deg)}
+.pricing-section{padding-block:76px 82px}
+.pricing-heading{max-width:620px;margin:0 auto 30px;text-align:center}
+.pricing-heading h2{font-size:clamp(31px,3.7vw,42px);margin-bottom:12px}
+.pricing-heading>p:last-child{font-size:13px;color:var(--muted);margin:0}
+.pricing-options{max-width:850px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:stretch}
+.pricing-option{background:#f3eee4;border:1px solid #e8e0d2;border-radius:10px 10px 10px 3px;padding:24px 26px 22px;display:flex;flex-direction:column}
+.pricing-personal{background:#e8efe6;border-color:#d5e1d5}
+.pricing-option-top{display:flex;align-items:center;gap:9px;min-height:18px;margin-bottom:11px;flex-wrap:wrap}
+.pricing-option-top .eyebrow{margin:0;font-size:9px}
+.pricing-dot{width:8px;height:8px;flex:0 0 8px;border-radius:50%;background:var(--coral)}
+.pricing-personal .pricing-dot{background:var(--green)}
+.pricing-option h3{font:25px/1.15 var(--serif);margin:0 0 9px}
+.pricing-description{font-size:12px;line-height:1.7;color:#626e65;min-height:42px;margin:0 0 13px}
+.pricing-rate{display:flex;align-items:baseline;gap:7px;margin:0 0 13px;color:var(--muted)}
+.pricing-rate strong{font:26px/1 var(--serif);letter-spacing:-.02em;color:var(--green)}
+.pricing-rate span{font-size:11px}
+.pricing-option ul{list-style:none;padding:0;margin:0 0 13px;display:grid;gap:7px}
+.pricing-option li{position:relative;padding-left:18px;color:#59645d;font-size:11px;line-height:1.55}
+.pricing-option li:before{content:'✓';position:absolute;left:0;top:0;color:var(--green);font-weight:700}
+.pricing-small-note{font-size:10px;line-height:1.6;color:#758077;border-top:1px solid #dcded3;padding-top:11px;margin:auto 0 0}
+.limited-label{margin-left:auto;color:#315c50;background:#d8e5d9;border-radius:20px;padding:4px 8px;font-size:9px;font-weight:700;letter-spacing:.03em}
+.pricing-note{max-width:850px;margin:19px auto 0;text-align:center;color:var(--muted);font-size:11px}
+.pricing-note strong{color:#536158;font-weight:700}
+@media(max-width:760px){.ai-english-section{padding:56px 0 60px}.ai-english-inner{grid-template-columns:1fr;gap:30px}.prompt-visual{max-width:420px}.pricing-section{padding-block:58px}.pricing-options{grid-template-columns:1fr;max-width:520px}.pricing-option{padding:22px}.pricing-description{min-height:0}.pricing-heading{margin-bottom:24px}}
