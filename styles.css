@@ -338,6 +338,7 @@ h2 {
 .step-icon {
   font-size: 27px;
   margin: 16px 0 17px;
+  display: inline-block;
 }
 .step-card h3 {
   font: 25px var(--serif);
@@ -848,7 +849,14 @@ h2 {
     font-size: clamp(43px, 11vw, 60px);
   }
   .hero-art {
+    display: none;
     height: 265px;
+    zoom: .5;
+    max-width: 70%;
+    margin: 0 auto;
+  }
+  .art-note {
+    font-size: 24px;
   }
   .sun-shape {
     width: 205px;
@@ -1065,6 +1073,7 @@ h2 {
 .benefit-card h3 {
   font: 25px/1.1 var(--serif);
   margin: 11px 0 8px;
+  display: flex;
 }
 .benefit-card p {
   font-size: 13px;
@@ -1073,7 +1082,7 @@ h2 {
   line-height: 1.65;
 }
 .benefit-mark {
-  display: grid;
+  display: inline-grid;
   place-items: center;
   width: 30px;
   height: 30px;
@@ -1081,6 +1090,10 @@ h2 {
   background: #f5e6b8;
   color: #a56c36;
   font-size: 15px;
+}
+.benefit-title {
+  display: inline-block;
+  margin-left: 4px;
 }
 .benefit-sentences {
   background: #e2ece3;
@@ -1261,9 +1274,10 @@ h2 {
     padding: 28px;
   }
   .bridge-mark {
-    width: 90px;
+/*    width: 90px;
     height: 90px;
-    font-size: 17px;
+*/    font-size: 17px;
+    zoom: .7;
   }
   .pricing-grid {
     grid-template-columns: 1fr;
